@@ -24,9 +24,8 @@ export const metadata: Metadata = {
   keywords: [
     profile.name,
     "Omar Antar portfolio",
-    "Full Stack Software Engineer",
     "Full Stack Developer",
-    "Software Engineer Riyadh",
+    "Full Stack Developer Jeddah",
     "Vue",
     "Nuxt",
     "React",

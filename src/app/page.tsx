@@ -7,7 +7,6 @@ import ArrowLink from "@/components/ArrowLink";
 import Card from "@/components/Card";
 import Nav from "@/components/Nav";
 import Section from "@/components/Section";
-import SkillGroups from "@/components/SkillGroups";
 import SocialLinks from "@/components/SocialLinks";
 import Spotlight from "@/components/Spotlight";
 import TagList from "@/components/TagList";
@@ -32,7 +31,7 @@ const personJsonLd = {
   email: `mailto:${profile.email}`,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Riyadh",
+    addressLocality: "Jeddah",
     addressCountry: "SA",
   },
   alumniOf: {
@@ -41,27 +40,31 @@ const personJsonLd = {
   },
   knowsAbout: [
     "Full-stack web development",
-    "Vue",
-    "Nuxt",
+    "TypeScript",
+    "JavaScript",
     "React",
     "Next.js",
+    "Vue",
+    "Nuxt",
     "Tailwind CSS",
     "Node.js",
     "Express",
     "REST API design",
-    "Database design",
+    "Swagger/OpenAPI",
     "Prisma",
     "PostgreSQL",
     "MySQL",
     "Redis",
-    "Vitest",
+    "Database design",
     "Jest",
-    "Web security",
+    "Vitest",
     "Docker",
     "CI/CD",
-    "Web performance",
-    "Web accessibility",
-    "Internationalization (i18n) and RTL",
+    "GitHub Actions",
+    "GitLab CI",
+    "Web security",
+    "System design",
+    "Clean architecture",
     "UI/UX design",
     "SEO",
     "AI-assisted development",
@@ -142,32 +145,36 @@ export default function Home() {
           <main id="content" className="pt-24 lg:w-13/25 lg:py-24">
             <Section id="about" title="About" label="About me">
               <p className="mb-4">
-                I’m a full-stack software engineer based in{" "}
-                <Highlight>{profile.location}</Highlight>, and I enjoy taking
-                products from an idea all the way to production, from database
-                and API design to the servers that keep them live.
+                I’m a full stack developer based in{" "}
+                <Highlight>{profile.location}</Highlight> with{" "}
+                <Highlight>3+ years of experience</Highlight> building and
+                maintaining scalable, secure web applications across the full
+                software development lifecycle.
               </p>
               <p className="mb-4">
-                At <Highlight>CodenDot</Highlight>, I helped deliver{" "}
-                <Highlight>10+ web applications</Highlight> for clients and
-                introduced the company’s first CI/CD pipeline. I’ve also shipped{" "}
-                <ProjectLink title="Mabeet">Mabeet</ProjectLink>, a
-                commission-free booking platform for Lebanese guesthouses, with
-                a team of 3, and built a{" "}
+                I’ve shipped <Highlight>15+ production applications</Highlight>{" "}
+                for <Highlight>12+ clients</Highlight> and designed and
+                maintained <Highlight>300+ REST API endpoints</Highlight>. With
+                a team of 3, I built{" "}
+                <ProjectLink title="Mabeet">Mabeet</ProjectLink>, a live booking
+                platform that took <Highlight>2nd place</Highlight> in the SE
+                NEXT SaaS Challenge, and on my own I built a{" "}
                 <ProjectLink title="Dental Clinic Management SaaS">
                   dental clinic SaaS
                 </ProjectLink>{" "}
-                and <ProjectLink title="ChefBey">ChefBey</ProjectLink> on my
-                own.
+                running at 2 clinics and{" "}
+                <ProjectLink title="ChefBey">ChefBey</ProjectLink>.
               </p>
               <p>
-                My core stack is Vue, Nuxt, React, Next.js, Node.js, Express,
-                PostgreSQL, Redis, and Docker. I care about{" "}
-                <Highlight>clean architecture</Highlight>, performance, and
-                accessibility, and I work daily with{" "}
-                <Highlight>Claude Code</Highlight> and{" "}
-                <Highlight>GitHub Copilot</Highlight>. I speak Arabic and
-                English, and build right-to-left interfaces for Arabic.
+                I work in TypeScript with React, Next.js, Vue, and Nuxt, and
+                build Node.js and Express APIs backed by PostgreSQL, MySQL, and
+                Redis. I test with Jest and Vitest, ship through CI/CD with
+                Docker, and apply <Highlight>clean architecture</Highlight>,
+                SOLID, and secure coding practices in Agile teams, and I work
+                daily with <Highlight>Claude Code</Highlight> and{" "}
+                <Highlight>GitHub Copilot</Highlight>. A UI/UX background helps
+                me work closely with designers and clients, and I speak Arabic
+                and English.
               </p>
             </Section>
 
@@ -267,10 +274,6 @@ export default function Home() {
                   internal
                 />
               </div>
-            </Section>
-
-            <Section id="skills" title="Skills" label="Skills and languages">
-              <SkillGroups />
             </Section>
 
             <Section
