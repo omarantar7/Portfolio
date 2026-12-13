@@ -129,7 +129,7 @@ export const projects: Project[] = [
     image: "/images/projects/mabeet.webp",
     imageAlt: "Mabeet homepage hero with a booking request card",
     description:
-      "A direct-booking platform for guesthouses in Lebanon that won 2nd place in the SE NEXT SaaS Challenge. It’s live with 3 hosts onboarded and 15+ rooms listed, taking commission-free direct bookings. On a team of 3, I built features across the backend and frontend of a multi-tenant Next.js and TypeScript platform with Prisma, separate repository and service layers, validated routes, and an OpenAPI contract. Availability syncs two ways with Booking.com and Airbnb over iCal, and the same room can’t be booked twice for the same night. Background work runs on cron jobs and Redis rate-limits the API. I owned the entire deployment: Docker images published to GHCR and deployed to a Linux VPS, with each release taking about 5 minutes.",
+      "A direct-booking platform for Lebanese guesthouses that won 2nd place in the SE NEXT SaaS Challenge in Lebanon. It’s live with 3 hosts onboarded and 15+ rooms listed, taking commission-free direct bookings. On a team of 3, I built features across the backend and frontend of a multi-tenant Next.js and TypeScript platform with Prisma, separate repository and service layers, validated routes, and an OpenAPI contract. Availability syncs two ways with Booking.com and Airbnb over iCal, and the same room can’t be booked twice for the same night. Background work runs on cron jobs and Redis rate-limits the API. I owned the entire deployment: Docker images published to GHCR and deployed to a Linux VPS, with each release taking about 5 minutes.",
     tags: [
       "Next.js",
       "TypeScript",

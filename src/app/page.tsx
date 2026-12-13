@@ -158,7 +158,7 @@ export default function Home() {
                 a team of 3, I built{" "}
                 <ProjectLink title="Mabeet">Mabeet</ProjectLink>, a live booking
                 platform that took <Highlight>2nd place</Highlight> in the SE
-                NEXT SaaS Challenge, and on my own I built a{" "}
+                NEXT SaaS Challenge in Lebanon, and on my own I built a{" "}
                 <ProjectLink title="Dental Clinic Management SaaS">
                   dental clinic SaaS
                 </ProjectLink>{" "}
