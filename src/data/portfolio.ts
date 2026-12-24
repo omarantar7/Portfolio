@@ -45,13 +45,13 @@ export const siteUrl =
 
 export const profile = {
   name: "Omar Antar",
-  role: "Full Stack Developer",
+  role: "Full Stack Software Engineer",
   tagline:
     "I build scalable, secure web apps and SaaS products, end to end.",
   description:
-    "Omar Antar is a full stack developer based in Jeddah, Saudi Arabia, with 3+ years of experience and 15+ production applications shipped for 12+ clients, building with TypeScript, React, Next.js, Vue, Nuxt, Node.js, PostgreSQL and Docker.",
+    "Omar Antar is a full stack software engineer based in Riyadh, Saudi Arabia, with 3+ years of experience and 14+ production applications delivered for 11+ clients, building with TypeScript, React, Next.js, Vue, Nuxt, Node.js, PostgreSQL and Docker.",
   photo: "/Profile.jpeg",
-  location: "Jeddah, Saudi Arabia",
+  location: "Riyadh, Saudi Arabia",
   email: "omarantar520@gmail.com",
   github: "https://github.com/omarantar7",
   linkedin: "https://www.linkedin.com/in/omar-antar-",
@@ -262,7 +262,7 @@ export const education = {
   period: "2019 — 2022",
   periodLabel: "2019 to 2022",
   degree: "Higher Technical Diploma in Management Information Technology",
-  school: "Institut Technique Orthodox",
+  school: "Institut Technique Orthodoxe",
   description:
     "A 3-year program certified by Lebanon’s Ministry of Education and Higher Education.",
 };

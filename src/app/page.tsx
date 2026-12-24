@@ -31,7 +31,7 @@ const personJsonLd = {
   email: `mailto:${profile.email}`,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Jeddah",
+    addressLocality: "Riyadh",
     addressCountry: "SA",
   },
   alumniOf: {
@@ -145,15 +145,15 @@ export default function Home() {
           <main id="content" className="pt-24 lg:w-13/25 lg:py-24">
             <Section id="about" title="About" label="About me">
               <p className="mb-4">
-                I’m a full stack developer based in{" "}
+                I’m a full stack software engineer based in{" "}
                 <Highlight>{profile.location}</Highlight> with{" "}
                 <Highlight>3+ years of experience</Highlight> building and
                 maintaining scalable, secure web applications across the full
                 software development lifecycle.
               </p>
               <p className="mb-4">
-                I’ve shipped <Highlight>15+ production applications</Highlight>{" "}
-                for <Highlight>12+ clients</Highlight> and designed and
+                I’ve shipped <Highlight>14+ production applications</Highlight>{" "}
+                for <Highlight>11+ clients</Highlight> and designed and
                 maintained <Highlight>300+ REST API endpoints</Highlight>. With
                 a team of 3, I built{" "}
                 <ProjectLink title="Mabeet">Mabeet</ProjectLink>, a live booking
